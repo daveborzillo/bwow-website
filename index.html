@@ -10,8 +10,8 @@
 
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Better Ways of Working | Free book and a new video every week</title>
-<meta name="description" content="AI made building fast. Deciding what not to build is now the hard part. Get United Agility free, plus one short video a week from Dave Borzillo, author of Sanity at Scale." />
+<title>Better Ways of Working | Decide what your team won't build</title>
+<meta name="description" content="AI made building cheap. Deciding what not to build is now the expensive part. A free worksheet and free lessons from Dave Borzillo, author of Sanity at Scale." />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -261,6 +261,18 @@ nav { flex-wrap: wrap; gap: 16px; }
 .foreword-box { padding: 28px 24px; }
 .cta-box { padding: 36px 24px; }
 }
+
+/* VIDEO FACADE */
+.video-facade { position: relative; display: block; width: 100%; max-width: 860px; aspect-ratio: 16 / 9; border: 1px solid var(--border); border-radius: 3px; overflow: hidden; background: var(--ink); cursor: pointer; padding: 0; margin-top: 32px; }
+.video-facade img { width: 100%; height: 100%; object-fit: cover; }
+.video-facade .play { position: absolute; left: 50%; top: 50%; transform: translate(-50%,-50%); width: 76px; height: 76px; border-radius: 50%; background: rgba(10,12,16,0.85); display: flex; align-items: center; justify-content: center; }
+.video-facade .play::after { content: ''; border-left: 24px solid #fff; border-top: 14px solid transparent; border-bottom: 14px solid transparent; margin-left: 6px; }
+.video-facade iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.video-caption { font-size: 0.85rem; color: var(--subtle); margin-top: 10px; }
+.proof-strip { display: flex; flex-wrap: wrap; gap: 10px 28px; margin-top: 28px; padding-top: 20px; border-top: 1px solid var(--border); font-size: 0.82rem; font-weight: 600; color: var(--muted); }
+.lead-body { font-size: 0.975rem; color: var(--muted); max-width: 60ch; line-height: 1.7; }
+.principle-card a.inline-link { color: var(--teal); font-weight: 700; font-size: 0.85rem; display: inline-block; margin-top: 10px; }
+.hero-single { max-width: 760px; }
 </style>
 </head>
 <body>
@@ -274,100 +286,103 @@ nav { flex-wrap: wrap; gap: 16px; }
 <a href="about.html">About</a>
 <a href="resources.html">Insights</a>
 <a href="books.html">Books</a>
-<a href="https://bwow.substack.com/p/start-here-and-grab-your-free-copy" target="_blank" rel="noopener" class="nav-cta">Get the Free Book →</a>
+<a href="#free-lesson" class="nav-cta">Free lesson, Jan 26 →</a>
 </nav>
 </div>
 </header>
 
 <main>
 
-<!-- HERO -->
+<!-- 1. PROBLEM -->
 <section class="hero">
 <div class="container">
-<div class="hero-inner">
-<div class="hero-content">
-<div class="eyebrow">Free book · New video every week</div>
+<div class="hero-content hero-single">
+<div class="eyebrow">For engineering and product leaders</div>
 <div class="hero-rule"></div>
-<h1>Your teams got faster.<br>Your organization<br><span style="color:var(--teal)">didn't.</span></h1>
-<p class="lead lead-first">AI made building fast. Deciding what not to build is now the hard part. I teach product teams how, through books, workshops and talks.</p>
-<p class="lead">Start with a free copy of <em>United Agility</em>, plus one short video a week on how teams are changing with AI.</p>
+<h1>Your teams got faster.<br>Your roadmap<br><span style="color:var(--teal)">didn't.</span></h1>
+<p class="lead lead-first">AI made building cheap. Deciding what not to build is now the expensive part.</p>
+<p class="lead">Everything is priority one. The same meeting happens every week. Everyone's busy, and nothing important ships. A busy team is not proof the plan is working.</p>
 <div class="hero-ctas">
-<a href="https://bwow.substack.com/p/start-here-and-grab-your-free-copy" target="_blank" rel="noopener" class="btn btn-teal">Get the free book</a>
-<a href="#this-week" class="btn btn-amazon">Watch this week's video</a>
-</div>
-</div>
-<div class="book-cover">
-<img src="united-agility-cover.png" alt="United Agility, second edition, by Dave Borzillo, book cover">
+<a href="#free-lesson" class="btn btn-teal">Save a seat: free lesson</a>
+<a href="backlog-bankruptcy.html" class="btn btn-ghost">Get the free worksheet</a>
 </div>
 </div>
 </div>
 </section>
 
-<!-- PROBLEM AND STAKES -->
+<!-- 2. EMPATHY + PROOF -->
 <section class="section section-alt">
 <div class="container">
-<div class="eyebrow-neutral">The problem</div>
-<h2>More output. <span>Same results.</span></h2>
-<p style="font-size:0.975rem; color:var(--muted); max-width:60ch; line-height:1.7;">Teams run great sprints pointed in the wrong direction. AI writes more code, and the queue of decisions behind it keeps growing. Someone ends up holding it all together. Often that someone is you.</p>
+<div class="eyebrow-neutral">Why it's hard</div>
+<h2>Nobody wants to be <span>the one who cuts.</span></h2>
+<p class="lead-body">Every item has a sponsor. Cutting feels like picking a fight, so the list grows and the team pays for it in engineering time, rework and repeat meetings.</p>
+<button type="button" class="video-facade" id="reel" data-id="PmqfItSS5U4" aria-label="Play: 312 items to 39, cut live">
+<img src="lesson1-highlight.jpg" alt="312 to 39: a backlog cut live in a free lesson" loading="lazy">
+<span class="play"></span>
+</button>
+<p class="video-caption">312 items to 39, cut live in a free lesson. Fictional Ledgerline backlog. 5 minutes.</p>
+<div class="proof-strip">
+<span>#1 in three Amazon categories at launch</span>
+<span>43 sign-ups for the first free lesson</span>
+<span>Guest on DrunkenPM Radio, Develpreneur and Badass Agile</span>
+<span>Foreword by Rob Broadhead</span>
+</div>
+</div>
+</section>
+
+<!-- 3. ANSWER -->
+<section class="section" id="free-lesson">
+<div class="container">
+<div class="eyebrow-neutral">How it works</div>
+<h2>Two hours. A published method. <span>Your team makes the cut.</span></h2>
+<p class="lead-body">I don't make the decision for you, and you don't make it alone. Your team does, with the methods from <em>Sanity at Scale</em>: Backlog Bankruptcy to cut the list, the Value Litmus Test to check what's left.</p>
+<div class="principles-grid">
+<div class="principle-card">
+<div class="principle-num">Step 1 · Free</div>
+<h3>Run the worksheet</h3>
+<p>About an hour on your own backlog. Ends with a short list and a four-line note for leadership.</p>
+<a href="backlog-bankruptcy.html" class="inline-link">Get the worksheet →</a>
+</div>
+<div class="principle-card">
+<div class="principle-num">Step 2 · Free</div>
+<h3>Join the next lesson</h3>
+<p>The Value Litmus Test: four questions that show whether work is worth doing. Tue Jan 26, 7 PM ET (4 PM PT), 30 minutes, on Maven. Seats open soon; subscribers hear first.</p>
+<a href="https://bwow.substack.com/p/start-here-and-grab-your-free-copy" target="_blank" rel="noopener" class="inline-link">Hear when seats open →</a>
+</div>
+<div class="principle-card">
+<div class="principle-num">Step 3</div>
+<h3>Bring it to your team</h3>
+<p>A 2-hour team workshop opens in April. Until then, <em>Sanity at Scale</em> is the manual behind the method.</p>
+<a href="https://a.co/d/0eW9MYsg" target="_blank" rel="noopener" class="inline-link">Get the book on Amazon →</a>
+</div>
+</div>
+</div>
+</section>
+
+<!-- 4. CHANGE -->
+<section class="section section-alt">
+<div class="container">
+<div class="eyebrow-neutral">What changes</div>
+<h2>From holding it together <span>to knowing what to cut.</span></h2>
 <div class="stakes-grid">
 <div class="stake-card card-bad">
 <h3>If nothing changes</h3>
 <ul class="check-list">
-<li>Faster building, slower deciding</li>
-<li>Meetings that end without a decision</li>
+<li>Planning commits to more than the team can ship</li>
+<li>Engineering spend goes to work nobody would pick today</li>
+<li>Same meeting, same arguments, next quarter</li>
 <li>Your best people burn out holding it together</li>
-<li>Agile gets renamed again instead of fixed</li>
 </ul>
 </div>
 <div class="stake-card card-good">
-<h3>When the system works</h3>
+<h3>When the team decides</h3>
 <ul class="check-list">
-<li>Small changes that actually ship</li>
-<li>Meetings that end in decisions</li>
-<li>Teams that deliver without a hero</li>
-<li>Leaders who can see where work is stuck</li>
+<li>A short list tied to three goals</li>
+<li>Meetings that end in a decision</li>
+<li>Stakeholders who know why their item waits</li>
+<li>A roadmap you can explain in four lines</li>
 </ul>
 </div>
-</div>
-</div>
-</section>
-
-<!-- GUIDE: EMPATHY AND AUTHORITY -->
-<section class="section">
-<div class="container">
-<div class="eyebrow-neutral">Why listen to me</div>
-<h2>I used to be <span>the hero.</span></h2>
-<div class="foreword-box">
-<blockquote>"I was waking up at 4am to answer calls no one else would answer. I thought that was dedication. It was actually a system failure, and I was the broken part."</blockquote>
-<div class="foreword-attr">Dave Borzillo · Author of <em>United Agility</em>, <em>Who Killed Agile?</em> and <em>Sanity at Scale</em> · Host, Team Coaching: Better Ways of Working</div>
-</div>
-</div>
-</section>
-
-<!-- THE PLAN -->
-<section class="section section-alt">
-<div class="container">
-<div class="eyebrow-neutral">The plan</div>
-<h2>Three steps. <span>No new framework.</span></h2>
-<div class="principles-grid">
-<div class="principle-card">
-<div class="principle-num">Step 1</div>
-<h3>Get the free book</h3>
-<p><em>United Agility</em> is the short primer on closing the gap between teams doing agile and an organization that is agile. Most people finish it in one sitting.</p>
-</div>
-<div class="principle-card">
-<div class="principle-num">Step 2</div>
-<h3>Watch every week</h3>
-<p>One short video each week, either a conversation with a practitioner or a research explainer, plus a two-minute summary.</p>
-</div>
-<div class="principle-card">
-<div class="principle-num">Step 3</div>
-<h3>Go deeper</h3>
-<p><em>Sanity at Scale</em> is the manual for leaders who want systems that work without a hero.</p>
-</div>
-</div>
-<div class="hero-ctas" style="margin-top:32px;">
-<a href="https://bwow.substack.com/p/start-here-and-grab-your-free-copy" target="_blank" rel="noopener" class="btn btn-teal">Start with step 1: get the free book</a>
 </div>
 </div>
 </section>
@@ -386,51 +401,15 @@ nav { flex-wrap: wrap; gap: 16px; }
 </div>
 </section>
 
-<!-- CORE PRINCIPLES -->
-<section class="section">
-<div class="container">
-<div class="eyebrow-neutral">Step 3: Sanity at Scale</div>
-<h2>Three moves. One <span>sustainable system.</span></h2>
-<div class="principles-grid">
-<div class="principle-card">
-<div class="principle-num">Part I &amp; II</div>
-<h3>Diagnose the Madness</h3>
-<p>The Hero Trap, Backlog Bankruptcy, the Dependency Web, and the Value Litmus Test. Understand why the system is broken before you try to fix it.</p>
-</div>
-<div class="principle-card">
-<div class="principle-num">Part III</div>
-<h3>Execution Without Exhaustion</h3>
-<p>Visualize the invisible, manage flow instead of people, and build the Daily Flight Check habit that keeps the system honest without status theater.</p>
-</div>
-<div class="principle-card">
-<div class="principle-num">Part IV</div>
-<h3>The Leadership Mandate</h3>
-<p>The shift from Chief Firefighter to Anti-Hero Leader. How to design for slack, let the ball drop safely, and build a self-correcting team.</p>
-</div>
-</div>
-</div>
-</section>
-
-<!-- FOREWORD PULL QUOTE -->
-<section class="section section-alt">
-<div class="container">
-<div class="eyebrow-neutral">From the foreword</div>
-<div class="foreword-box">
-<blockquote>"Heroes do not scale. Systems do. The organizations that thrive over the next decade will be the ones that build resilient operational systems, clear guardrails, and sustainable decision structures, where normal people can consistently do exceptional work without burning themselves out."</blockquote>
-<div class="foreword-attr">Rob Broadhead, Founder, RB Consulting · Fractional CIO · Host, Develpreneur Podcast</div>
-</div>
-</div>
-</section>
-
-<!-- FINAL CTA -->
+<!-- 5. END RESULT -->
 <section class="section">
 <div class="container">
 <div class="cta-box">
 <div class="eyebrow-neutral">Start here</div>
-<h2>Lead a team that doesn't <span>need a hero.</span></h2>
-<p>Get <em>United Agility</em> free, plus one short video every week. Unsubscribe anytime.</p>
+<h2>Walk into planning with a list <span>you can defend.</span></h2>
+<p>Run the free worksheet this week. Save a seat for the next free lesson. Read the book behind both.</p>
 <div class="cta-buttons">
-<a href="https://bwow.substack.com/p/start-here-and-grab-your-free-copy" target="_blank" rel="noopener" class="btn btn-teal">Get the free book →</a>
+<a href="backlog-bankruptcy.html" class="btn btn-teal">Get the free worksheet →</a>
 <a href="https://a.co/d/0eW9MYsg" target="_blank" rel="noopener" class="btn btn-amazon">Get Sanity at Scale on Amazon →</a>
 </div>
 </div>
@@ -452,5 +431,15 @@ nav { flex-wrap: wrap; gap: 16px; }
 </footer>
 
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "bef654dcdcd3465b824b90bd32bad513"}'></script><!-- End Cloudflare Web Analytics -->
+<script>
+document.getElementById('reel').addEventListener('click', function () {
+  var f = document.createElement('iframe');
+  f.src = 'https://www.youtube-nocookie.com/embed/' + this.dataset.id + '?autoplay=1&rel=0';
+  f.title = '312 items to 39, cut live';
+  f.allow = 'autoplay; encrypted-media; picture-in-picture';
+  f.allowFullscreen = true;
+  this.replaceChildren(f);
+}, { once: true });
+</script>
 </body>
 </html>
