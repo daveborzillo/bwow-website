@@ -268,6 +268,8 @@ nav { flex-wrap: wrap; gap: 16px; }
 .video-facade .play { position: absolute; left: 50%; top: 50%; transform: translate(-50%,-50%); width: 76px; height: 76px; border-radius: 50%; background: rgba(10,12,16,0.85); display: flex; align-items: center; justify-content: center; }
 .video-facade .play::after { content: ''; border-left: 24px solid #fff; border-top: 14px solid transparent; border-bottom: 14px solid transparent; margin-left: 6px; }
 .video-facade iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.video-title { font-size: 1.05rem; font-weight: 800; margin-top: 32px; }
+.video-title + .video-facade { margin-top: 12px; }
 .video-caption { font-size: 0.85rem; color: var(--subtle); margin-top: 10px; }
 .proof-strip { display: flex; flex-wrap: wrap; gap: 10px 28px; margin-top: 28px; padding-top: 20px; border-top: 1px solid var(--border); font-size: 0.82rem; font-weight: 600; color: var(--muted); }
 .lead-body { font-size: 0.975rem; color: var(--muted); max-width: 60ch; line-height: 1.7; }
@@ -316,11 +318,12 @@ nav { flex-wrap: wrap; gap: 16px; }
 <div class="eyebrow-neutral">Why it's hard</div>
 <h2>Nobody wants to be <span>the one who cuts.</span></h2>
 <p class="lead-body">Every item has a sponsor. Cutting feels like picking a fight, so the list grows and the team pays for it in engineering time, rework and repeat meetings.</p>
+<h3 class="video-title">Highlights from the first free lesson: 312 items cut to 39, live</h3>
 <button type="button" class="video-facade" id="reel" data-id="PmqfItSS5U4" aria-label="Play: 312 items to 39, cut live">
 <img src="lesson1-highlight.jpg" alt="312 to 39: a backlog cut live in a free lesson" loading="lazy">
 <span class="play"></span>
 </button>
-<p class="video-caption">312 items to 39, cut live in a free lesson. Fictional Ledgerline backlog. 5 minutes.</p>
+<p class="video-caption">5-minute highlight reel. Fictional Ledgerline backlog. Join the next one live on <a href="#free-lesson" style="color:var(--teal);font-weight:600;">Tue Jan 26</a>.</p>
 <div class="proof-strip">
 <span>#1 in three Amazon categories at launch</span>
 <span>43 sign-ups for the first free lesson</span>
