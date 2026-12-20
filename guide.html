@@ -365,7 +365,8 @@ body { background: #fff; font-size: 11pt; }
 <li><strong>3</strong>After that, one short video a week. Unsubscribe anytime.</li>
 </ol>
 <div class="signup-box">
-<form class="guide-form" id="guide-form" data-source="site" novalidate>
+<iframe name="guide-sink" id="guide-sink" title="" style="display:none" aria-hidden="true"></iframe>
+<form class="guide-form" id="guide-form" action="https://bwow.substack.com/api/v1/free?nojs=true" method="POST" target="guide-sink" data-source="site" novalidate>
 <label for="gf-email" class="sr-only">Email address</label>
 <input id="gf-email" type="email" required placeholder="you@company.com" autocomplete="email">
 <button class="btn btn-teal" type="submit">Send me the guide</button>
