@@ -255,6 +255,16 @@ nav { flex-wrap: wrap; gap: 16px; }
 }
 .signup-box { margin-top: 28px; max-width: 480px; }
 .signup-box iframe { width: 100%; height: 150px; border: 1px solid var(--border); border-radius: 8px; background: var(--white); }
+.guide-form { display: flex; gap: 10px; flex-wrap: wrap; }
+.guide-form input[type=email] { flex: 1 1 220px; min-width: 0; padding: 14px 16px; font: inherit; font-size: 1rem; border: 1px solid var(--border-strong); border-radius: 8px; background: var(--white); color: var(--ink); }
+.guide-form input[type=email]:focus { outline: 2px solid var(--teal); border-color: var(--teal); }
+.guide-form button:disabled { opacity: .7; cursor: default; }
+.guide-msg { flex-basis: 100%; font-size: .9rem; line-height: 1.5; margin: 0; }
+.guide-msg:empty { display: none; }
+.guide-msg.ok { color: var(--teal-dark); background: var(--teal-muted); padding: 12px 14px; border-radius: 8px; }
+.guide-msg.err { color: var(--red); }
+.guide-msg a { color: inherit; font-weight: 600; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .signup-note { font-size: 0.85rem; color: var(--muted); margin-top: 10px; line-height: 1.5; }
 .signup-alt { font-size: 0.9rem; margin-top: 18px; }
 .signup-alt a { color: var(--teal); font-weight: 600; text-decoration: none; }
@@ -355,7 +365,12 @@ body { background: #fff; font-size: 11pt; }
 <li><strong>3</strong>After that, one short video a week. Unsubscribe anytime.</li>
 </ol>
 <div class="signup-box">
-<iframe id="guide-embed" src="https://bwow.substack.com/embed?utm_source=site&amp;utm_campaign=what-we-wont-build" title="Get the free guide" frameborder="0" scrolling="no"></iframe>
+<form class="guide-form" id="guide-form" data-source="site" novalidate>
+<label for="gf-email" class="sr-only">Email address</label>
+<input id="gf-email" type="email" required placeholder="you@company.com" autocomplete="email">
+<button class="btn btn-teal" type="submit">Send me the guide</button>
+<p class="guide-msg" id="guide-msg" role="status"></p>
+</form>
 </div>
 <p class="signup-note">Already subscribed? The guide link is in your welcome email.</p>
 <p class="signup-note"><a href="next.html" style="color:var(--teal);font-weight:600;">Or join the next free live lesson →</a></p>
@@ -397,12 +412,6 @@ body { background: #fff; font-size: 11pt; }
 </footer>
 
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "bef654dcdcd3465b824b90bd32bad513"}'></script><!-- End Cloudflare Web Analytics -->
-<script>
-(function(){
-  var q=new URLSearchParams(location.search), s=q.get('utm_source')||'site', m=q.get('utm_medium')||'';
-  var f=document.getElementById('guide-embed');
-  if(f){f.src='https://bwow.substack.com/embed?utm_source='+encodeURIComponent(s)+(m?'&utm_medium='+encodeURIComponent(m):'')+'&utm_campaign=what-we-wont-build';}
-})();
-</script>
+<script src="signup.js"></script>
 </body>
 </html>
