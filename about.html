@@ -214,6 +214,10 @@ border-radius: 0 3px 3px 0;
 .contact-line { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
 .contact-line a { font-size: 0.875rem; color: #6ee7b7; font-weight: 600; }
 .contact-label { font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: rgba(255,255,255,0.3); width: 60px; flex-shrink: 0; }
+.speaking-feature { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; margin-top: 40px; }
+.speaking-feature img { width: 100%; height: auto; border: 1px solid var(--border); border-radius: 3px; }
+.speaking-feature h3 { font-size: 1.2rem; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 8px; }
+.speaking-feature p { font-size: 0.975rem; color: var(--muted); line-height: 1.7; margin-bottom: 24px; }
 /* FOOTER */
 footer { background: var(--paper); border-top: 1px solid var(--border); padding: 28px 0; }
 .footer-inner { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 14px; }
@@ -228,6 +232,7 @@ footer { background: var(--paper); border-top: 1px solid var(--border); padding:
 .services-grid { grid-template-columns: 1fr; }
 .books-grid { grid-template-columns: 1fr; }
 .speaking-grid { grid-template-columns: 1fr; }
+.speaking-feature { grid-template-columns: 1fr; gap: 24px; }
 .nav-inner { flex-wrap: wrap; height: auto; padding: 12px 32px; gap: 10px; }
 nav { flex-wrap: wrap; gap: 16px; }
 .footer-inner { flex-direction: column; align-items: flex-start; }
@@ -303,6 +308,14 @@ The ideas aren't complicated. The hard part is doing them consistently. That's w
 <h3>Podcast</h3>
 <p>Team Coaching: Better Ways of Working. Conversations with practitioners on how teams deliver without heroics. Want to be a guest? Get in touch.</p>
 <span class="service-tag">Podcast &middot; Guests</span>
+</div>
+</div>
+<div class="speaking-feature">
+<img src="speaking-pmiwdc-podium.jpg" width="660" height="540" loading="lazy" alt="Dave Borzillo at the podium with a microphone at PMIWDC">
+<div class="speaking-feature-text">
+<h3>Dave at PMIWDC</h3>
+<p>Speaking to the Washington, DC chapter of the Project Management Institute.</p>
+<a href="#speaking" class="btn btn-teal">Book Dave to Speak →</a>
 </div>
 </div>
 </div>
